@@ -1,0 +1,3 @@
+﻿  Template.cpp
+C:\Users\AzeBa\Desktop\cpp\Tekrar1\Template\Dictionary.h(76): warning C4715: 'Dictionary<int,std::basic_string<char,std::char_traits<char>,std::allocator<char> > >::item': not all control paths return a value
+  Template.vcxproj -> C:\Users\AzeBa\Desktop\cpp\Tekrar1\x64\Debug\Template.exe
